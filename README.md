@@ -1,87 +1,64 @@
-<img width="100%" src="assets/header.svg" alt="Suraj B V, Software Engineer at Clean Fanatics" />
+<img width="100%" src="assets/cover.svg" alt="Comic cover: The adventures of Suraj B V, Software Engineer at Clean Fanatics" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=1000&color=E0459B&center=true&vCenter=true&width=700&lines=Welcome+to+my+profile!;I+build+with+React+%26+React+Native;Real-time+backends+with+Convex;Content+powered+by+Sanity+CMS" alt="Typing animation: React, React Native, Convex and Sanity" />
-</p>
+<img width="100%" src="https://raw.githubusercontent.com/suraj-bv/suraj-bv/output/strip.svg" alt="Today's comic strip" />
 
-<p align="center">
-  <a href="https://drive.google.com/file/d/1OdJNuVq91EjFQcYi7GFTBGYsHoPg50cn/view?usp=sharing"><img src="https://img.shields.io/badge/RESUME-0e75b6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
-  <a href="mailto:surajbv5566@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-e0459b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
-  <a href="https://surajbv.me"><img src="https://img.shields.io/badge/PORTFOLIO-12132b?style=for-the-badge&logo=githubpages&logoColor=white" alt="PORTFOLIO" /></a>
-  <a href="https://www.linkedin.com/in/suraj-bv/"><img src="https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LINKEDIN" /></a>
-  <a href="https://leetcode.com/u/suraj-bv/"><img src="https://img.shields.io/badge/LEETCODE-c98a12?style=for-the-badge&logo=leetcode&logoColor=white" alt="LEETCODE" /></a>
-  <a href="https://x.com/Suraj_bv_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <img src="https://komarev.com/ghpvc/?username=suraj-bv&label=VISITORS&color=12132b&style=for-the-badge" alt="Profile views" />
-</p>
+<img width="100%" src="assets/chapter1.svg" alt="Origin story: BE Information Science from 2022, Hack-2-Intern winner in Dec 2024, intern at Clean Fanatics in Nov 2025, Software Engineer since May 2026" />
 
-**Hey, I'm Suraj!** I'm a software engineer at **Clean Fanatics** in Bangalore, where I build the customer-facing service platform and the internal tools behind it with **React, React Native, Convex and Sanity CMS**. I started there as an intern automating business workflows on Zoho, and today I work on booking, wallet and referral, and partner-training systems. I enjoy AI/ML, automation and solving messy problems with clean code.
+<img width="100%" src="assets/chapter2.svg" alt="Missions: helped triple website bookings, built a shared wallet and referral platform, a partner-training sandbox, and fought production bugs" />
 
-<img width="100%" src="assets/world-map.svg" alt="World map of my journey: Python Plains, SQL Caves, API Bridge, React City, Convex Castle, and the still locked AI Peaks" />
+<img width="100%" src="assets/showdown.svg" alt="Animated showdown: the hero defeats a production bug with a hotfix" />
 
-<img width="100%" src="assets/quest-log.svg" alt="Quest log. Bookings: 1,000+ to 3,000+ a month: Helped triple website bookings by improving booking and service workflows. Shared wallet &amp; referral platform: Wallet credits, referral attribution and reward workflows. Partner-training sandbox: Feature-flagged, backward compatible, kept apart from live operational data. Sanity CMS integration: Centralised content for the customer website and app. Civil operations hub: Geofenced attendance and dashboards: 20+ construction sites, 25+ users. Zoho automation: 50+ Deluge routines, REST endpoints and a Salesforce lead sync" />
+<img width="100%" src="assets/gadgets.svg" alt="Utility belt: React, React Native, TypeScript, JavaScript, Convex, Sanity, Node.js, Express, Python, SQL, MongoDB, Zoho" />
 
-## 🗺️ Side quests
+<img width="100%" src="https://raw.githubusercontent.com/suraj-bv/suraj-bv/output/power.svg" alt="Live power level from GitHub activity" />
 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| **[WanderMate](https://wandermate.surajbv.me)** · [code](https://github.com/suraj-bv/WanderMate) | Finds travel partners with a 0–100 compatibility score, mutual matching and real-time chat with read receipts | React, Convex, Clerk |
-| **[Clinic Front Desk](https://github.com/suraj-bv/clinic-frontdesk)** | Patient queueing and appointments for clinics | TypeScript |
-| **[Task Manager](https://github.com/suraj-bv/task-manager)** | Full-stack task management app | TypeScript |
-| **[Portfolio](https://surajbv.me)** · [code](https://github.com/suraj-bv/suraj-bv.github.io) | A terminal-themed tour of my work | JavaScript |
+<img width="100%" src="assets/side-title.svg" alt="CHAPTER 4: SIDE QUESTS" />
 
-<img width="100%" src="assets/trophy-room.svg" alt="Trophy room. Hack-2-Intern winner: VTU Mysore, Dec 2024: first shortlisted for a paid internship among 200+. Hackathon champion: Led a team to build a solution website within 24 hours (2024). HackerRank 5-star in Python: Also a merit scholarship for academic excellence, 2022-2024. Certifications: NPTEL: DSA in Java, Python, DBMS. Coursera: Generative AI for Everyone" />
+<img width="100%" src="assets/story-sourcerer.svg" alt="SOURCERER: THE CODE Q&amp;A AGENT. Problem: Where on earth does FastAPI do that? Built with LiteLLM + Python and no LangChain. It searches the code, then answers." />
 
-<img width="100%" src="assets/boss-fight.svg" alt="Turn-based battle: Suraj defeats a production bug using console.log, Convex real-time sync and git push" />
+<a href="https://wandermate.surajbv.me"><img width="100%" src="assets/story-wandermate.svg" alt="WANDERMATE. Problem: Big trip planned. Nobody to go with! Built with React + Convex and live chat. Matched, chatting, packing!" /></a>
 
-### 🎮 Your turn. Choose a move:
+<a href="https://github.com/suraj-bv/clinic-frontdesk"><img width="100%" src="assets/story-clinic.svg" alt="CLINIC FRONT DESK. Problem: Who is next? The queue is chaos! Built with React + TypeScript and shadcn-ui. Queue and bookings, sorted." /></a>
+
+<a href="https://github.com/suraj-bv/task-manager"><img width="100%" src="assets/story-tasks.svg" alt="TASK MANAGER. Problem: Which task was it again? I forgot! Built with React Native and Expo + Convex. Synced on every device." /></a>
+
+<img width="100%" src="assets/trophies.svg" alt="Trophies: Hack-2-Intern winner, hackathon champion, HackerRank 5-star Python, CGPA 9.06" />
+
+<img width="100%" src="assets/bonus-title.svg" alt="BONUS STRIP: THE SNAKE ATTACKS" />
+
+<img width="100%" src="https://raw.githubusercontent.com/suraj-bv/suraj-bv/output/snake.svg" alt="Snake eating my contribution graph" />
+
+<img width="100%" src="assets/finale.svg" alt="To be continued: next up is AI/ML. Get in touch below" />
+
+<h3 align="center">⚡ Choose what happens next</h3>
 
 <details>
-<summary><b>🔍 INSPECT the player</b></summary>
+<summary><b>🦸 Reveal the superpower</b></summary>
 <br />
 
-<img width="100%" src="assets/player-card.svg" alt="Software Engineer at Clean Fanatics, building the customer service platform and operations tools. Background in Python, DSA, SQL and REST APIs, learning AI/ML. Ask me about React, React Native and Convex." />
+<img width="100%" src="assets/secret-power.svg" alt="SECRET FILE: SUPERPOWER. My power? Making data update live with Convex, before you can even hit refresh." />
 
 </details>
 
 <details>
-<summary><b>🎒 LOOT the inventory</b></summary>
+<summary><b>😱 Reveal the weakness</b></summary>
 <br />
 
-<img width="100%" src="assets/inventory.svg" alt="React, React Native, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Convex, Sanity, Node.js, Express, Python, MongoDB, MySQL, Git, VS Code, Postman" />
+<img width="100%" src="assets/secret-weakness.svg" alt="SECRET FILE: WEAKNESS. “It is just a tiny change.” Famous last words. I still test it. Usually." />
 
 </details>
 
 <details>
-<summary><b>🏆 VIEW the high scores</b></summary>
+<summary><b>📡 Light the signal</b></summary>
 <br />
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=suraj-bv&show_icons=true&theme=synthwave&hide_border=true&border_radius=0" alt="GitHub stats" />
-  <img height="170" src="https://streak-stats.demolab.com/?user=suraj-bv&theme=synthwave&hide_border=true&border_radius=0" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=suraj-bv&theme=radical&no-frame=true&column=4" alt="GitHub trophies" />
-</p>
+<img width="100%" src="assets/secret-hire.svg" alt="SECRET FILE: THE SIGNAL. Building something ambitious? Light the signal. My inbox is right below." />
 
 </details>
 
-<details>
-<summary><b>💬 TALK to the player</b></summary>
-<br />
-
-> **SURAJ:** "Hey, traveller! Ask me about React, React Native, Convex or full-stack web."
->
-> 📫 [Send a message](mailto:surajbv5566@gmail.com) · 📄 [Read my resume](https://drive.google.com/file/d/1OdJNuVq91EjFQcYi7GFTBGYsHoPg50cn/view?usp=sharing)
-
-</details>
-
-<p align="center"><img src="assets/title-snake.svg" alt="Snake mode" /></p>
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suraj-bv/suraj-bv/output/snake-dark.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/suraj-bv/suraj-bv/output/snake.svg" alt="Snake eating my contribution graph" />
-  </picture>
+  <a href="https://surajbv.me"><img src="https://img.shields.io/badge/PORTFOLIO-e63946?style=for-the-badge" alt="PORTFOLIO" /></a>
+  <a href="https://drive.google.com/file/d/1OdJNuVq91EjFQcYi7GFTBGYsHoPg50cn/view?usp=sharing"><img src="https://img.shields.io/badge/RESUME-ffd23f?style=for-the-badge" alt="RESUME" /></a>
+  <a href="https://www.linkedin.com/in/suraj-bv/"><img src="https://img.shields.io/badge/LINKEDIN-1d4ed8?style=for-the-badge" alt="LINKEDIN" /></a>
+  <a href="mailto:surajbv5566@gmail.com"><img src="https://img.shields.io/badge/EMAIL-141414?style=for-the-badge" alt="EMAIL" /></a>
 </p>
-
