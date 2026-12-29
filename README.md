@@ -1,53 +1,41 @@
-<h1 align="center">Hi 👋, I'm Suraj B V</h1>
-<h3 align="center">Software Engineer @ Clean Fanatics — React, React Native, Convex & Sanity CMS</h3>
+<img width="100%" src="assets/header.svg" alt="Suraj B V, Software Engineer at Clean Fanatics" />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=suraj-bv&label=Profile%20views&color=0e75b6&style=flat" alt="suraj-bv" /> </p>
-
-- 🔭 I'm building the customer-facing service platform and internal operations tools at **Clean Fanatics** — booking, wallet/referral, and partner-training systems.
-
-- 🌱 Background in Python, DSA, SQL, and REST APIs, with an interest in AI/ML.
-
-- 📄 Check out my resume - [My Resume](https://drive.google.com/file/d/1OdJNuVq91EjFQcYi7GFTBGYsHoPg50cn/view?usp=sharing)
-
-- 💬 Ask me about **React, React Native, Convex, and full-stack web development**
-
-- 📫 Reach me at **surajbv5566@gmail.com**
-
----
-
-<h3 align="left">GitHub Trophies:</h3>
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=suraj-bv&theme=flat&no-frame=true&row=1&column=7" alt="suraj-bv" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=14&pause=1000&color=E0459B&center=true&vCenter=true&width=700&lines=Welcome+to+my+profile!;I+build+with+React+%26+React+Native;Real-time+backends+with+Convex;Content+powered+by+Sanity+CMS" alt="Typing animation: React, React Native, Convex and Sanity" />
 </p>
 
-<h3 align="left">GitHub Stats:</h3>
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=suraj-bv&show_icons=true&locale=en" alt="suraj-bv" />
+  <a href="https://drive.google.com/file/d/1OdJNuVq91EjFQcYi7GFTBGYsHoPg50cn/view?usp=sharing"><img src="https://img.shields.io/badge/RESUME-0e75b6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+  <a href="mailto:surajbv5566@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-e0459b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+  <img src="https://komarev.com/ghpvc/?username=suraj-bv&label=VISITORS&color=12132b&style=for-the-badge" alt="Profile views" />
 </p>
 
-<h3 align="left">Streak Stats:</h3>
+<img width="100%" src="assets/player-card.svg" alt="Software Engineer at Clean Fanatics, building the customer service platform and operations tools. Background in Python, DSA, SQL and REST APIs, learning AI/ML. Ask me about React, React Native and Convex." />
+
+<img width="100%" src="assets/quests.svg" alt="Current quests: booking, wallet and referrals, partner training" />
+
+<img width="100%" src="assets/inventory.svg" alt="React, React Native, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Convex, Sanity, Node.js, Express, Python, MongoDB, MySQL, Git, VS Code, Postman" />
+
+<p align="center"><img src="assets/title-scores.svg" alt="High scores" /></p>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=suraj-bv" alt="suraj-bv" />
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=suraj-bv&show_icons=true&theme=synthwave&hide_border=true&border_radius=0" alt="GitHub stats" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=suraj-bv&theme=synthwave&hide_border=true&border_radius=0" alt="GitHub streak" />
 </p>
 
----
+<p align="center"><img src="assets/title-snake.svg" alt="Snake mode" /></p>
 
-<h3 align="left">Languages and Tools:</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suraj-bv/suraj-bv/output/snake-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/suraj-bv/suraj-bv/output/snake.svg" alt="Snake eating my contribution graph" />
+  </picture>
+</p>
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/React_Native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
-![Convex](https://img.shields.io/badge/Convex-%23EE342F.svg?style=flat&logo=lightning&logoColor=white)
-![Sanity](https://img.shields.io/badge/Sanity-%23F03E2F.svg?style=flat&logo=sanity&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
-![HTML](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB)
-![MongoDB](https://img.shields.io/badge/mongodb-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=flat&logo=mysql&logoColor=white)
-![VSCode](https://img.shields.io/badge/VSCode-%23007ACC.svg?style=flat&logo=visual-studio-code&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+<details>
+<summary><b>🏆 Trophy cabinet (click to open)</b></summary>
+<br />
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=suraj-bv&theme=radical&no-frame=true&column=4" alt="GitHub trophies" />
+</p>
+</details>
